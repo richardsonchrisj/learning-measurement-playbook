@@ -1,0 +1,97 @@
+{
+  "description": "Sample xAPI statements matching the taxonomy in templates/xapi-event-taxonomy.md",
+  "statements": [
+    {
+      "actor": {
+        "name": "Jordan Learner",
+        "mbox": "mailto:jordan@example.com"
+      },
+      "verb": {
+        "id": "http://adlnet.gov/expapi/verbs/responded",
+        "display": { "en-US": "responded" }
+      },
+      "object": {
+        "id": "https://org.example/courses/data-privacy-101/scenario/1/question/2",
+        "definition": {
+          "name": { "en-US": "A colleague asks you to share your login credentials. What do you do?" },
+          "type": "http://adlnet.gov/expapi/activities/cmi.interaction",
+          "interactionType": "choice"
+        }
+      },
+      "result": {
+        "response": "Decline and point them to the access request process"
+      },
+      "context": {
+        "registration": "8f7a6b5c-4d3e-2f1a-0b9c-8d7e6f5a4b3c",
+        "contextActivities": {
+          "parent": [{ "id": "https://org.example/courses/data-privacy-101/scenario/1" }],
+          "grouping": [{ "id": "https://org.example/programs/security-fluency-2026" }]
+        },
+        "extensions": {
+          "https://org.example/xapi/v1/extensions/cohort": "2026-q3-emea"
+        }
+      },
+      "timestamp": "2026-07-04T18:30:00Z"
+    },
+    {
+      "actor": {
+        "name": "Jordan Learner",
+        "mbox": "mailto:jordan@example.com"
+      },
+      "verb": {
+        "id": "https://w3id.org/xapi/dod-isd/verbs/practiced",
+        "display": { "en-US": "practiced" }
+      },
+      "object": {
+        "id": "https://org.example/simulations/difficult-feedback/run",
+        "definition": {
+          "name": { "en-US": "Difficult feedback practice simulation" },
+          "type": "http://adlnet.gov/expapi/activities/simulation"
+        }
+      },
+      "result": {
+        "completion": true,
+        "duration": "PT11M20S"
+      },
+      "context": {
+        "contextActivities": {
+          "grouping": [{ "id": "https://org.example/programs/manager-foundations-2026" }]
+        },
+        "extensions": {
+          "https://org.example/xapi/v1/extensions/attempt-number": 2
+        }
+      },
+      "timestamp": "2026-07-04T19:02:41Z"
+    },
+    {
+      "actor": {
+        "name": "Jordan Learner",
+        "mbox": "mailto:jordan@example.com"
+      },
+      "verb": {
+        "id": "https://w3id.org/xapi/dod-isd/verbs/applied",
+        "display": { "en-US": "applied" }
+      },
+      "object": {
+        "id": "https://org.example/skills/ai-assisted-drafting",
+        "definition": {
+          "name": { "en-US": "AI-assisted document drafting" },
+          "type": "http://adlnet.gov/expapi/activities/performance"
+        }
+      },
+      "result": {
+        "success": true,
+        "response": "Drafted the Q3 vendor summary with the assistant, iterated twice, verified figures manually before sending"
+      },
+      "context": {
+        "contextActivities": {
+          "grouping": [{ "id": "https://org.example/programs/ai-fluency-2026" }]
+        },
+        "extensions": {
+          "https://org.example/xapi/v1/extensions/source": "self-report"
+        }
+      },
+      "timestamp": "2026-07-06T16:45:00Z"
+    }
+  ]
+}
